@@ -1,0 +1,190 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #f4eaff, #fff8df);
+    color: #65465c;
+    min-height: 100vh;
+}
+
+.app-container {
+    max-width: 950px;
+    margin: auto;
+    padding: 25px;
+}
+
+.app-header {
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    color: #e879a5;
+}
+
+.app-header p {
+    margin-top: 8px;
+    color: #98738d;
+}
+
+.welcome {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    color: #d85f91;
+    margin-bottom: 12px;
+}
+
+.quote-card {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px #eacddd;
+    margin-bottom: 40px;
+}
+
+.quote-card h2 {
+    color: #d96d9b;
+    margin-bottom: 20px;
+}
+
+.quote-card p#dailyQuote {
+    font-size: 21px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.quote-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    background: #f39abb;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #df719d;
+    transform: translateY(-2px);
+}
+
+.favorite-button {
+    background: #a88acb;
+}
+
+.favorite-button:hover {
+    background: #8967b2;
+}
+
+.message {
+    color: #d8759c;
+    font-size: 14px;
+    margin-top: 15px;
+    min-height: 18px;
+}
+
+.activities h2,
+.favorites-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #b66a9b;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.category-card {
+    background: white;
+    color: #b66a9b;
+    padding: 22px 10px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #ead5e5;
+    font-weight: bold;
+}
+
+.category-card.active {
+    background: #f5d5e4;
+    outline: 2px solid #e879a5;
+}
+
+.favorites-section {
+    margin-top: 45px;
+}
+
+.favorite-item {
+    background: white;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 10px #ead5e5;
+    line-height: 1.6;
+}
+
+.favorite-item button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    font-size: 13px;
+    background: #b69bd7;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 20px;
+    color: #98738d;
+    background: white;
+    border-radius: 18px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 45px;
+    padding: 20px;
+    color: #a17b98;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .app-container {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+
+    .welcome h1 {
+        font-size: 26px;
+    }
+
+    .quote-card {
+        padding: 25px 15px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
